@@ -1,0 +1,7 @@
+node_modules
+.next
+.verification
+artifacts
+package-lock.json
+supabase
+tests/database-access.sql
